@@ -60,3 +60,17 @@ body .ca-dialog .ca-view{background:#080809}
 body .ca-dialog .ca-save{background:#c4ad84;color:#171717;border-color:#c4ad84}
 body .ca-page .ca-file-top span:last-child,body .ca-page .ca-file-foot span:last-child,body .ca-page .ca-arrow{color:#c4ad84}
 @media(max-width:700px){body .ca-page .ca-head{margin:0 0 14px;padding:10px 0 16px;min-height:0}body .ca-page{padding:0 0 16px}}
+
+/* Home archive entrance — neutral research-space panel. */
+body button.ca-home-link[data-go="archive"],body button.ca-home-link[data-go="archive"]:hover{background:#111113!important;border:1px solid #39383a!important;border-radius:5px!important;box-shadow:none!important;color:#e8e5df!important;padding:18px 22px;gap:16px;position:relative;overflow:hidden;isolation:isolate}
+body button.ca-home-link[data-go="archive"]:hover{background:#19191c!important;border-color:#777064!important}
+body button.ca-home-link[data-go="archive"]:focus-visible{outline:2px solid #c4ad84;outline-offset:3px}
+body .ca-home-link .ca-home-emblem{background:transparent!important;border:0!important;width:48px;height:48px;flex:none;font-size:0!important;position:relative;color:#c4ad84!important}
+body .ca-home-link .ca-home-emblem:before{content:'';position:absolute;inset:3px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23c4ad84' stroke-width='1.15'%3E%3Cpath d='M24 3 45 15 45 33 24 45 3 33 3 15Z' opacity='.45'/%3E%3Cpath d='M24 9 40 18 24 27 8 18Z M8 24 24 33 40 24 M8 30 24 39 40 30'/%3E%3Ccircle cx='24' cy='9' r='1.5' fill='%23c4ad84'/%3E%3C/svg%3E")}
+body .ca-home-link small{font-size:0!important;letter-spacing:0!important;color:#c4ad84!important}
+body .ca-home-link small:after{content:'CIVILIZATION ARCHIVE';font:500 10px/1.5 system-ui,sans-serif;letter-spacing:.14em}
+body .ca-home-link strong{font-size:19px;font-weight:600;color:#e8e5df!important}
+body .ca-home-link>span:nth-child(2)>span{color:#b0ada8!important;font-size:12px}
+body .ca-home-link>b{color:#c4ad84!important;font-weight:400;position:relative;z-index:1}
+body .ca-home-link:after{content:'';position:absolute;z-index:-1;right:50px;top:0;bottom:0;width:180px;pointer-events:none;background:center/cover no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 100' fill='none' stroke='%23c4ad84' stroke-width='.7' opacity='.18'%3E%3Ccircle cx='120' cy='50' r='38'/%3E%3Ccircle cx='120' cy='50' r='26'/%3E%3Cpath d='M0 72H42L64 50H180 M120 0V100 M93 23L147 77 M93 77L147 23'/%3E%3Ccircle cx='64' cy='50' r='2'/%3E%3C/svg%3E")}
+@media(max-width:600px){body button.ca-home-link[data-go="archive"]{padding:14px;gap:10px}body .ca-home-link:after{display:none}}
