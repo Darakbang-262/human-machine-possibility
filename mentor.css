@@ -15,3 +15,10 @@
 @keyframes mentor-arrive{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}@keyframes mentor-portrait-arrive{from{opacity:.5;transform:scale(.9)}to{opacity:1;transform:none}}@keyframes mentor-text-arrive{from{opacity:.35}to{opacity:1}}
 @media(max-width:620px){#app .mentor-launch{width:72px;right:10px;bottom:max(14px,env(safe-area-inset-bottom))}.mentor-dialog{width:calc(100vw - 22px);max-height:calc(100dvh - 22px)}.mentor-dialog .mentor-inner{padding:38px 16px 19px}.mentor-dialog .mentor-layout{grid-template-columns:1fr;gap:16px;min-height:0}.mentor-dialog .mentor-portrait{width:min(42vw,180px);margin:0 auto}.mentor-dialog .mentor-bubble:before{left:calc(50% - 6px);top:-7px;transform:rotate(135deg)}.mentor-dialog .mentor-dialogue{gap:12px}.mentor-dialog .mentor-copy{font-size:14px;line-height:1.85}.mentor-dialog .mentor-bubble{padding:17px}}
 @media(prefers-reduced-motion:reduce){#app .mentor-launch,.mentor-dialog,.mentor-dialog *{animation:none!important;transition:none!important}}
+
+/* Copy the displayed dialogue without changing the story state. */
+.mentor-dialog .mentor-tools{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-top:-7px;min-width:0}
+.mentor-dialog .mentor-copy-status{color:var(--m-muted);font-size:11px;line-height:1.5;text-align:right;overflow-wrap:anywhere}
+.mentor-dialog .mentor-copy-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex:none;min-height:36px;padding:6px 10px!important;border:1px solid var(--m-line)!important;border-radius:3px!important;background:#151517!important;color:var(--m-gold)!important;box-shadow:none!important;font-size:12px!important;font-weight:400!important;cursor:pointer}
+.mentor-dialog .mentor-copy-button:hover{border-color:var(--m-gold)!important;background:#1d1b19!important}
+@media(max-width:620px){.mentor-dialog .mentor-tools{margin-top:-4px}.mentor-dialog .mentor-copy-button{min-height:44px}}
